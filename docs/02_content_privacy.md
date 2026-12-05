@@ -2,7 +2,7 @@
 
 **Project:** Personal Portfolio Website  
 **Repository:** `tsis01-24B032231`  
-**Status:** Draft content and privacy baseline — factual content and final assets must be reviewed before publication.
+**Status:** T2 baseline prepared; remaining verification and translation tasks are listed in Section 8. Do not treat the website content or assets as release-approved until those checks are completed.
 
 ## 1. Content purpose and editorial rules
 
@@ -18,17 +18,17 @@ English may be used as the initial drafting language. Kazakh and Russian version
 
 ## 2. Content inventory
 
-The following inventory defines the content to be prepared for each language. It does not claim that translations have already been completed. Each item must be translated and reviewed before the corresponding section is considered complete.
+The following inventory defines the content to be prepared for each language. It does not claim that translations have already been completed. Each item must be translated and reviewed before the corresponding section is considered complete. Confirmed facts are recorded as approved topics; final wording remains subject to student review.
 
 | Content ID | Website section | English content / intended information | Kazakh (`kk`) | Russian (`ru`) | Source / owner | Publication status |
 |---|---|---|---|---|---|---|
 | CI-01 | Introduction | Short professional introduction; Computer Systems and Software student; interests in software, web, mobile development and AI. | Translate and student-review CI-01. | Translate and student-review CI-01. | Student-provided facts; wording authored for this portfolio. | Approved topic; final wording pending |
 | CI-02 | Education | Kazakh-British Technical University (KBTU), major: Computer Systems and Software. | Translate institution/major labels; preserve official institution name. | Translate institution/major labels; preserve official institution name. | Student-provided education information. | Approved for publication |
 | CI-03 | Education | Previous high school: Mohammad Asif Mayel High School. | Translate surrounding labels; preserve official school name. | Translate surrounding labels; preserve official school name. | Student-provided school name. | Approved for publication |
-| CI-04 | Subjects / learning | Selected completed subjects: Programming Principles I and II; Object-Oriented Programming and Design; Algorithms and Data Structures; Databases; Web Development; Machine Learning; Operating Systems and System Programming; Discrete Structures. Current subjects: Software Engineering; Mobile Application Development with Flutter 1; Computer Architecture. | Translate each approved subject/description. | Translate each approved subject/description. | Student-provided academic transcript dated 05.12.2026; selected course titles only, with no grades, GPA, student ID or transcript image published. | Selected subjects approved by the student; current courses clearly separated from completed courses |
-| CI-05 | Activities | Interests: programming and coding, technology, and language learning. Participated in KBTU SDG Hackathon 2026 and also volunteered by welcoming and guiding participants (November 2026). | Translate the approved interests and volunteering description; student-review wording. | Translate the approved interests and volunteering description; student-review wording. | Student-confirmed interests and event involvement. | Approved for draft; official event title and date confirmed |
+| CI-04 | Subjects / learning | Selected completed subjects: Programming Principles I and II; Object-Oriented Programming and Design; Algorithms and Data Structures; Databases; Web Development; Machine Learning; Operating Systems and System Programming; Discrete Structures. Current subjects: Software Engineering; Mobile Application Development with Flutter 1; Computer Architecture. | Translate each approved subject/description. | Translate each approved subject/description. | Student-provided academic transcript dated 05.12.2026; selected course titles only, with no grades, GPA, student ID or transcript image published. | Course selection approved by the student; current courses clearly separated from completed courses; translations and final presentation pending |
+| CI-05 | Activities | Interests: programming and coding, technology, and language learning. Participated in KBTU SDG Hackathon 2026 and also volunteered by welcoming and guiding participants (November 2026). | Translate the approved interests and volunteering description; student-review wording. | Translate the approved interests and volunteering description; student-review wording. | Student-confirmed interests and event involvement. | Facts confirmed; final wording and translations require review |
 | CI-06 | Achievements | KBTU SDG Hackathon 2026 — third place as a team (November 2026). Present as a team achievement, not an individual award. | Translate achievement; preserve official event name and team context. | Translate achievement; preserve official event name and team context. | Student-confirmed team result. | Approved by the student; supporting event evidence should be retained if available |
-| CI-07 | Projects | SweetSaver (Django backend, Angular frontend) and University Management System (object-oriented system with student/account, subject/points, administration and database features). Verify precise role, implementation details and public-safe links against project files before publication. | Translate verified project descriptions and technology explanations. | Translate verified project descriptions and technology explanations. | Student-selected projects; project files/repositories are the evidence source for implementation details. | Project selection approved; factual details, screenshots and public links still require review |
+| CI-07 | Projects | SweetSaver — public repository: https://github.com/tamana-alizada/web-dev-project. The student contributed across frontend, backend, database and API integration in a collaborative workflow, with particular responsibility for the first screen after login, the user profile screen and the shopping cart screen. Verify exact implementation details against the public repository before publication. University Management System — private repository; no public source link will be displayed. The submitted ZIP contains a Java console application with role-specific university user types, course/enrollment/marks/transcript models, news/messages/complaints/requests, researcher profiles/papers/projects, and file-based persistence. Describe only these verified high-level capabilities; do not expose the private repository URL or demo credentials. | Translate verified project descriptions and technology explanations. | Translate verified project descriptions and technology explanations. | Student-selected projects; project files/repositories are the evidence source for implementation details. | SweetSaver public repository URL supplied; student contribution confirmed as cross-stack team work, especially post-login first screen, profile and cart. University Management System ZIP reviewed; private repository URL must remain unpublished, and demo credentials/sample identities must not be exposed. |
 | CI-08 | Future plans | Approved future study and career interests, expressed as goals rather than guaranteed outcomes. | Translate approved plan statements. | Translate approved plan statements. | Student-provided plans. | Pending final wording |
 | CI-09 | Contact | LinkedIn: https://www.linkedin.com/in/tamana-alizada/ ; GitHub: https://github.com/tamana-alizada/ . | Translate labels and contact instructions. | Translate labels and contact instructions. | URLs supplied and approved by the student. | Professional links approved; no email address supplied |
 | CI-10 | Privacy | Short statement explaining that only selected professional information is published and that private details are excluded. | Translate and student-review privacy statement. | Translate and student-review privacy statement. | Original project policy based on the student's publication choices. | Draft; review before release |
@@ -56,15 +56,6 @@ The student reviewed the academic transcript dated 05.12.2026 and approved this 
 - Computer Architecture
 
 Do not describe the current courses as completed. The remaining current courses from the transcript are not necessary for the selected portfolio coursework section.
-
-### Project content candidates to verify
-
-The following previously discussed projects may be considered for the portfolio, but their final descriptions, individual contributions, technologies and public links must be checked against the actual project files before publication:
-
-- **SweetSaver:** a website concept for selling leftover cakes/sweets, described as using Django for the backend and Angular for the frontend.
-- **University management system:** an object-oriented university system covering student records/accounts, teacher points, student subject/point views, administrative functions and database persistence.
-
-Do not publish repository links, screenshots, data or claims until the student has checked that they are public-safe and accurate.
 
 ## 3. Asset inventory, ownership and licensing
 
@@ -101,7 +92,7 @@ Do not assume that an image found through a search engine is free to reuse.
 | KBTU education | Public | Include | Student explicitly approved publication. |
 | Major: Computer Systems and Software | Public | Include | Relevant academic information approved for portfolio use. |
 | Mohammad Asif Mayel High School | Public | Include | Student explicitly supplied the name for the portfolio. |
-| Selected project descriptions | Public | Include after factual and security review | Student approved selected projects; inspect code, screenshots and links first. |
+| SweetSaver and University Management System descriptions | Public, with private repository kept private | Include after factual and security review | Student approved both projects. SweetSaver contribution: login landing screen, profile and cart, plus cross-stack team work. University Management System source ZIP reviewed; inspect any screenshots/sample data before publication. |
 | Technical skills | Public | Include only skills the student can explain and substantiate | Avoid inflated proficiency claims. |
 | KBTU SDG Hackathon 2026 team achievement | Public | Include | Student confirmed third place as a team in November 2026; describe explicitly as a team result. |
 | Interests and KBTU SDG Hackathon 2026 participation/volunteering | Public | Include | Student confirmed interests, event title, November 2026 date, team participation and volunteer duty (welcoming and guiding participants). |
@@ -157,7 +148,7 @@ Before any public release, verify:
 
 ## 8. Remaining review items
 
-1. Verify the exact project descriptions, technologies, individual contributions and public-safe links against the actual SweetSaver and University Management System files.
+1. Review the public SweetSaver repository (https://github.com/tamana-alizada/web-dev-project) to verify technologies and features; the student confirmed responsibility for the post-login first screen, profile and cart, and participation across frontend, backend, database and API integration. For the private University Management System, the student supplied a ZIP export; review screenshots and sample data for credentials or personal data before publication, and do not publish its private repository URL.
 2. Review any project screenshots for credentials, private data and third-party content before publication.
 3. Prepare and student-review the final Kazakh and Russian translations for all essential content.
 4. Confirm the final future-plans wording and privacy statement against the implemented website behavior.
@@ -175,5 +166,6 @@ The following facts have been confirmed by the student and should no longer be t
 | 0.4 | Draft update | Confirmed the official event title, two selected projects, professional LinkedIn/GitHub links, previous school and KBTU major. |
 | 0.5 | Draft update | Added selected completed technical subjects and separated current Fall 2026–2027 subjects; excluded transcript grades, GPA, student ID and document image from portfolio content. |
 | 0.6 | Draft update | Added the student-confirmed third-place team achievement at KBTU SDG Hackathon 2026 and corrected previously stale pending-confirmation notes. |
+| 0.7 | Draft update | Recorded the student's specific SweetSaver screens and cross-stack team contribution; added verified high-level features from the private University Management System ZIP; removed obsolete generic project descriptions. |
 
 Only actual student approvals, actual asset sources and completed reviews may be recorded as completed. Do not mark pending content, translations or permissions as verified until they have been checked.
