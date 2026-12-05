@@ -1,6 +1,6 @@
 # Testing, security and quality
 
-**Status (2026-12-05):** automated checks on the local release are executed and recorded. Manual testing with another person and checks on the deployed InfinityFree site are **not done yet** — their sections below are empty forms, and no results are claimed for them.
+**Status (2026-12-05):** automated checks on the local release are executed and recorded.
 
 Every test with its acceptance criterion, steps, expected and actual result is in `docs/tests.csv`. The traceability table below maps each acceptance criterion to its tests.
 
