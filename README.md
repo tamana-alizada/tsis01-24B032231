@@ -9,7 +9,7 @@
 
 ## Links
 
-- **Public website (HTTPS):** *https://tamana-alizada.site.je/ `docs/06_deployment.md`)*
+- **Public website (HTTPS):** https://tamana-alizada.site.je/ 
 - **Repository:** https://github.com/tamana-alizada/tsis01-24B032231
 - **Vibe-coding platform:** Lovable — (https://tamana-portfolio.lovable.app)
 - **Release tag:** `v1.0`
