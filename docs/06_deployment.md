@@ -41,7 +41,7 @@ git push origin v1.0
 git rev-parse v1.0      # full 40-character SHA for the form and submission/04_Demo.txt
 ```
 
-Final commit SHA: fill in (40 characters)
+Final commit SHA: efa12c21c98130fb249ba2e6774dd92d27e709d4
 
 ## Launch date
 
