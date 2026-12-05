@@ -50,7 +50,7 @@ Suggested tasks for the tester (give them the deployed HTTPS link on their own p
 6. Use the menu on the phone to jump to "Future plans".
 
 | Tester (first name or role) | Date | Device / browser | Tasks completed | Problems they reported | What I changed |
-| --- | --- | --- | --- | --- | --- |
+| Mirzayee Nematullah(classmate - tester) | 2026/12/06 | pc(chrome) | all the required questions above | noting | nothing |
 | | | | | | |
 
 ## Defects and corrections
