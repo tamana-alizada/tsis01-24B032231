@@ -1,0 +1,24 @@
+flowchart TB
+    subgraph M["MOBILE — low-fidelity structure"]
+      H["COMPACT HEADER: Name | Menu | KK RU EN | Theme"]
+      N["EXPANDED MENU: Intro / Education / Subjects / Activities / Projects / Plans / Contact / Privacy"]
+      I["HERO — STACKED"]
+      IL["Tamana Alizada | Computer Systems and Software | Short introduction | View projects | Contact"]
+      IR["Professional portrait | centered | circular crop | descriptive alt text"]
+      E["EDUCATION: KBTU + major | Previous school"]
+      S["SUBJECTS: Completed list | Current list"]
+      A["ACTIVITIES: Interests | Volunteering | Team achievement"]
+      P["PROJECTS — STACKED CARDS"]
+      PS["SweetSaver: purpose | own contribution | public repository"]
+      PU["University Management System: Java/OOP | verified features | no private link"]
+      F["FUTURE PLANS: Study and career goals"]
+      C["CONTACT: LinkedIn | GitHub"]
+      PR["PRIVACY: Short statement"]
+      FT["FOOTER"]
+      H --> N
+      H --> I
+      I --> IL --> IR --> E --> S --> A --> P
+      P --> PS
+      P --> PU
+      P --> F --> C --> PR --> FT
+    end

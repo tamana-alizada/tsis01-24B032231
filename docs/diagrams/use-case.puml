@@ -1,0 +1,22 @@
+@startuml
+left to right direction
+actor Visitor
+rectangle "Personal Portfolio Website" {
+  usecase "View portfolio sections" as UC1
+  usecase "Navigate between sections" as UC2
+  usecase "Switch language (KK/RU/EN)" as UC3
+  usecase "Switch light/dark theme" as UC4
+  usecase "Open project repository" as UC5
+  usecase "Open LinkedIn or GitHub profile" as UC6
+  usecase "Read privacy statement" as UC7
+  usecase "Use mobile navigation" as UC8
+}
+Visitor --> UC1
+Visitor --> UC2
+Visitor --> UC3
+Visitor --> UC4
+Visitor --> UC5
+Visitor --> UC6
+Visitor --> UC7
+Visitor --> UC8
+@enduml

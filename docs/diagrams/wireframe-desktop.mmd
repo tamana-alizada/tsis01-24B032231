@@ -1,0 +1,24 @@
+flowchart TB
+    subgraph D["DESKTOP — low-fidelity structure"]
+      H["HEADER: Name / wordmark | Intro Education Subjects Activities Projects Plans Contact Privacy | KK RU EN | Theme"]
+      I["TWO-COLUMN HERO"]
+      IL["LEFT: Tamana Alizada | Computer Systems and Software | Short introduction | View projects | Contact"]
+      IR["RIGHT: Student-provided professional portrait | circular crop | descriptive alt text"]
+      E["EDUCATION: KBTU + major | Previous school"]
+      S["SUBJECTS: Completed courses | Currently studying"]
+      A["ACTIVITIES: Interests | Volunteering | KBTU SDG Hackathon 2026 — third place as a team"]
+      P["PROJECTS"]
+      PS["SweetSaver: purpose | contribution: post-login screen, profile, cart | public repository"]
+      PU["University Management System: Java/OOP | verified features | no private repository link"]
+      F["FUTURE PLANS: Study and career goals"]
+      C["CONTACT: LinkedIn | GitHub"]
+      PR["PRIVACY: Short privacy statement"]
+      FT["FOOTER: Copyright / section links"]
+      H --> I
+      I --> IL
+      I --> IR
+      I --> E --> S --> A --> P
+      P --> PS
+      P --> PU
+      P --> F --> C --> PR --> FT
+    end

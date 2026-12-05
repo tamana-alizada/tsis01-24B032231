@@ -1,0 +1,23 @@
+@startuml
+skinparam componentStyle rectangle
+actor "Visitor" as Visitor
+
+package "Browser" {
+  [index.html\nSemantic page sections] as HTML
+  [styles.css\nResponsive layout + themes] as CSS
+  [app.js\nNavigation + UI behavior] as JS
+  [translations.js\nkk / ru / en dictionaries] as I18N
+  database "localStorage\n(language, theme only)" as Store
+}
+
+cloud "InfinityFree HTTPS hosting" as Host
+cloud "External professional links\nLinkedIn / GitHub / SweetSaver repo" as External
+
+Host --> HTML : serves static assets
+Visitor --> HTML : views and interacts
+HTML --> CSS : presentation
+HTML --> JS : behavior
+JS --> I18N : reads translated strings
+JS --> Store : reads/writes preferences
+HTML --> External : opens selected links
+@enduml
