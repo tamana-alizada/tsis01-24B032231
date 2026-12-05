@@ -1,1 +1,43 @@
-id,type,parent,text,priority,iteration
+﻿id,type,parent,text,priority,iteration
+FR-01,FR,,The website shall provide a home/introduction section that identifies the student and summarizes their academic and professional interests.,high,1
+US-01,US,FR-01,"As an internship recruiter, I want to understand the student's identity and interests from the home section so that I can quickly assess relevance.",high,1
+AC-01,AC,US-01,"Given the home page is open, When a visitor views the introduction, Then the page displays a concise student introduction and academic/professional interests.",high,1
+FR-02,FR,,"The website shall present education information, including KBTU, the student's major and previous high school, using only student-approved facts.",high,1
+US-02,US,FR-02,"As a recruiter, I want to review the student's education so that I can understand their academic background.",high,1
+AC-02,AC,US-02,"Given the education section is available, When a visitor opens it, Then KBTU, the major and previous high school are presented accurately using approved information.",high,1
+FR-03,FR,,The website shall present completed subjects or a selected learning portfolio with accurate descriptions.,medium,1
+US-03,US,FR-03,"As a lecturer, I want to see selected completed subjects or learning evidence so that I can understand the student's academic development.",medium,1
+AC-03,AC,US-03,"Given the subjects/learning section is available, When a visitor opens it, Then each displayed subject or learning item has an accurate, understandable description.",medium,1
+FR-04,FR,,"The website shall present hobbies, achievements and extracurricular activities that the student approves for public display.",medium,1
+US-04,US,FR-04,"As a fellow student or developer, I want to learn about the student's interests and activities so that I can identify shared interests.",medium,1
+AC-04,AC,US-04,"Given the activities section is available, When a visitor opens it, Then only student-approved hobbies, achievements and extracurricular activities are displayed.",medium,1
+FR-05,FR,,"The website shall present selected projects with descriptions, technologies used and links only where safe to publish.",high,1
+US-05,US,FR-05,"As an internship recruiter, I want to inspect selected projects and their technologies so that I can evaluate practical experience.",high,1
+AC-05,AC,US-05,"Given the projects section is available, When a visitor selects a project, Then its purpose, the student's contribution, technologies and any approved public link are shown.",high,1
+FR-06,FR,,The website shall present future study and career plans using student-approved information.,medium,2
+US-06,US,FR-06,"As a potential employer, I want to understand the student's future direction so that I can assess alignment with opportunities.",medium,2
+AC-06,AC,US-06,"Given the plans section is available, When a visitor opens it, Then the website presents the student's approved future study and career interests without unsupported claims.",medium,2
+FR-07,FR,,"Visitors shall be able to switch between Kazakh, Russian and English from every main page, and essential content and interface text shall update to the selected language.",high,1
+US-07,US,FR-07,"As a visitor, I want to choose Kazakh, Russian or English so that I can read the website in my preferred supported language.",high,1
+AC-07,AC,US-07,"Given a main page is open, When the visitor selects KK, RU or EN, Then all essential visible content and interface labels update to that language and the html lang attribute becomes kk, ru or en respectively.",high,1
+FR-08,FR,,The website shall provide professional contact links and a short privacy statement without exposing unnecessary personal information.,high,2
+US-08,US,FR-08,"As a potential collaborator or recruiter, I want a professional way to contact the student and understand the site's privacy approach.",high,2
+AC-08,AC,US-08,"Given the contact and privacy sections are available, When a visitor opens them, Then approved professional contact links and a concise privacy statement are displayed without a home address or personal phone number.",high,2
+FR-09,FR,,The website shall provide consistent navigation between all main content sections.,high,1
+US-09,US,FR-09,"As a visitor, I want consistent navigation so that I can move between portfolio sections without becoming lost.",high,1
+AC-09,AC,US-09,"Given a visitor is on any main page or section, When they use the primary navigation, Then the selected destination opens or scrolls into view and the visitor can continue navigating.",high,1
+FR-10,FR,,The website shall provide a working dark/light theme toggle that allows visitors to switch the visual theme.,medium,2
+US-11,US,FR-10,"As a visitor, I want to switch between light and dark themes so that I can choose a comfortable viewing appearance.",medium,2
+AC-11,AC,US-11,"Given the website is open, When the visitor activates the theme toggle, Then the visual theme changes and text and controls remain readable.",medium,2
+NFR-01,NFR,,"At a 375px viewport and common desktop widths, content shall fit the screen without horizontal page scrolling; navigation and content shall remain usable.",high,1
+US-10,US,NFR-01,"As a mobile visitor, I want the portfolio to fit my screen so that I can read and navigate without horizontal scrolling.",high,1
+AC-10,AC,US-10,"Given the website is viewed at a 375px viewport, When each main section is inspected, Then no page-level horizontal scrolling occurs and all controls remain usable.",high,2
+NFR-02,NFR,,"Main sections, language controls and contact links shall be easy to find and use; navigation labels shall be consistent in all supported languages.",high,1
+NFR-03,NFR,,"The site shall use semantic landmarks and headings, keyboard-operable controls, visible focus indicators, sufficient text contrast and meaningful alternative text for informative images.",high,1
+NFR-04,NFR,,"The public site and repository shall not expose home address, personal phone number, grades, private documents, private photographs, passwords, tokens or other unnecessary personal data.",high,1
+NFR-05,NFR,,The deployed site shall use HTTPS; no secrets shall be committed; external links and any input mechanisms shall be reviewed for safe behavior. No authentication will be implemented unless a justified need and threat model are documented.,high,2
+NFR-06,NFR,,Pages shall avoid unnecessary dependencies and oversized assets; images shall be appropriately sized and the site shall remain responsive on typical mobile connections.,medium,2
+NFR-07,NFR,,"Content, styles and behavior shall be organized clearly; repeated interface elements and translations shall use a consistent structure; repository instructions shall document conventions and commands.",medium,2
+NFR-08,NFR,,The site shall be checked in at least two modern browsers and on desktop and mobile-sized viewports.,medium,2
+NFR-09,NFR,,"Essential navigation, language switching and assets shall work on the deployed HTTPS website; unavailable external destinations shall not prevent core site use.",high,2
+NFR-10,NFR,,"Text shall use UTF-8; Kazakh and Cyrillic characters shall render correctly; the document language shall update to kk, ru or en when the visitor switches language.",high,1
