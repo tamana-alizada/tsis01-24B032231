@@ -1,4 +1,4 @@
-﻿id,type,parent,text,priority,iteration
+id,type,parent,text,priority,iteration
 FR-01,FR,,The website shall provide a home/introduction section that identifies the student and summarizes their academic and professional interests.,high,1
 US-01,US,FR-01,"As an internship recruiter, I want to understand the student's identity and interests from the home section so that I can quickly assess relevance.",high,1
 AC-01,AC,US-01,"Given the home page is open, When a visitor views the introduction, Then the page displays a concise student introduction and academic/professional interests.",high,1

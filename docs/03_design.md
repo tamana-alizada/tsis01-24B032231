@@ -2,7 +2,7 @@
 
 **Project:** Personal portfolio website  
 **Repository:** `tsis01-24B032231`  
-**Status:** Design baseline draft — single-page architecture and portrait-based hero approved by the student; teacher design checkpoint approval is pending  
+**Status:** Design baseline — single-page architecture and portrait-based hero approved by the student; implemented in `src/` (see §4.4 "As built"); teacher design checkpoint approval is pending  
 **Design approach:** Single-page, responsive, multilingual modern developer portfolio
 
 ## 1. Design goals
@@ -30,7 +30,7 @@ The student approved the single-page portfolio approach. The primary navigation 
 7. Contact (`#contact`)
 8. Privacy statement (`#privacy`)
 
-The language selector and theme toggle are global controls in the header. On mobile, the navigation collapses behind a menu button; language controls remain available in the mobile navigation.
+The language selector and theme toggle are global controls in the header. On mobile, the section navigation collapses behind a menu button; the language buttons and theme toggle stay visible in the compact header, so the language can be changed from anywhere without opening the menu.
 
 Editable sitemap source: `docs/diagrams/sitemap.mmd`.
 
@@ -63,8 +63,8 @@ The wireframes describe structure and hierarchy, not final visual styling.
 - No horizontal scrolling at 375px width.
 
 Editable wireframe sources:
-- `docs/diagrams/wireframe-desktop.mmd`
-- `docs/diagrams/wireframe-mobile.mmd`
+- `docs/diagrams/wireframe-desktop.svg` and `wireframe-mobile.svg` — box-layout low-fidelity wireframes (PNG renders alongside)
+- `docs/diagrams/wireframe-desktop.mmd` and `wireframe-mobile.mmd` — the same structure as Mermaid flowcharts (renders `*-flow.png`)
 
 ### 3.3 Portrait asset and presentation
 
@@ -111,7 +111,7 @@ JavaScript modules/functions:
 - `toggleMobileMenu()`: opens/closes the mobile navigation.
 - `closeMobileMenu()`: closes it after a navigation selection.
 
-The names above describe planned responsibilities; implementation names may change if documented during T4.
+The names above describe planned responsibilities; the implemented names are listed in §4.4.
 
 ## 4.3 Project card content and interaction
 
@@ -131,10 +131,25 @@ University Management System card:
 - Selected features: role-based user types, course and enrollment records, marks/transcripts, university communication features, research profiles/projects and file-based persistence.
 - Repository is private; do not display a repository URL, demo credentials or seeded account details.
 
+## 4.4 As built (T4 implementation)
+
+The design above was implemented first in Lovable as a React/TanStack Start app, then delivered as plain static files because InfinityFree serves static files only (`ai/exchange-06.md`, `exchange-07.md`):
+
+| File | Role (layer) |
+| --- | --- |
+| `src/index.html` | Page shell: `<meta charset="utf-8">`, viewport, title, description, stylesheet and script links; the full page prerendered in English so it is readable without JavaScript. |
+| `src/assets/translations.js` | **Content layer.** `TRANSLATIONS` = one dictionary per language (`en`, `kk`, `ru`, `fa`) with identical keys: names, navigation, every section's text, accessibility labels, metadata. `LINKS` = LinkedIn, GitHub and SweetSaver repository URLs. |
+| `src/assets/app.js` | **Interaction layer.** `renderPage(dictionary, links, state)` builds the header, the eight sections and the footer from one dictionary (all text escaped by `esc()`); `applyMeta()` sets `<html lang/dir>`, title and meta tags; click handling for `data-testid="lang-*"`, the theme button and `data-testid="menu"`; `updateActive()` + IntersectionObserver highlight the current section. |
+| `src/assets/styles.css` | **Styling layer.** Reset, CSS variables for light (`:root`) and dark (`.dark`) themes, layout, breakpoints at 1000 px and 640 px, focus and skip-link styles, reduced-motion rule. |
+| `src/fonts/` | Self-hosted DM Sans and IBM Plex Mono (no external font service). |
+| `src/.htaccess` | UTF-8 charset, index file, basic security headers, HTTPS redirect (enabled after SSL is active). |
+
+Language switching: a click on a language button sets the state, saves `tamana-language` in `localStorage`, re-renders the page from that dictionary and updates `<html lang>` (`kk`, `ru`, `en`, or `fa-AF` with `dir="rtl"`). Because the page is re-rendered in place, the visitor stays at the same scroll position (no reload, not sent back to the top). Theme: toggles the `dark` class on `<html>` and saves `tamana-theme`; a tiny inline script in `<head>` applies the saved theme before the page paints.
+
 ## 5. Navigation and multilingual behavior
 
 - Section links use stable anchors and preserve the single-page structure.
-- The language selector is available from the header on desktop and inside the mobile navigation on small screens.
+- The language selector is always visible in the header, on desktop and on small screens.
 - Language buttons must use `data-testid="lang-kk"`, `data-testid="lang-ru"` and `data-testid="lang-en"`.
 - The mobile menu button must use `data-testid="menu"`.
 - Changing language updates all essential visible content, navigation labels, button text and metadata, and updates the root `<html lang>` attribute to exactly `kk`, `ru` or `en`.
@@ -170,6 +185,7 @@ University Management System card:
 | DD-03 | Store language and theme preferences in `localStorage`. | Preferences persist between visits without accounts. | Preferences are device/browser-specific and may be unavailable in private browsing. | Provide sensible defaults and handle storage errors gracefully. |
 | DD-04 | Keep all three languages in structured translation dictionaries. | Consistent layout and easier completeness checks. | Translation keys can be missed or translations can differ in length. | Maintain a translation checklist and test long labels on mobile. |
 | DD-05 | Provide light and dark themes using CSS variables. | Supports readability preferences and a consistent visual system. | Both themes require contrast and component-state testing. | Check text, links, focus rings, borders and disabled states in both themes. |
+| DD-06 | Deliver the Lovable React prototype as plain static HTML/CSS/JS rather than running the React/TanStack build. | Works on InfinityFree (static files only); no build tools or packages needed; small and fast (≈ 650 KB, 11 files). | The static files no longer update automatically from Lovable; later Lovable edits must be re-applied by hand. | Kept the text in one `translations.js` with the same keys as the Lovable dictionaries; documented the workflow in `AGENTS.md`. |
 
 ## 9. Accessibility and responsive design rules
 
@@ -188,15 +204,16 @@ University Management System card:
 | Assignment requirement | Design evidence |
 |---|---|
 | Sitemap | `diagrams/sitemap.mmd` |
-| Desktop low-fidelity wireframe | `diagrams/wireframe-desktop.mmd` |
-| Mobile low-fidelity wireframe | `diagrams/wireframe-mobile.mmd` |
+| Desktop low-fidelity wireframe | `diagrams/wireframe-desktop.svg` (+ `.mmd`) |
+| Mobile low-fidelity wireframe | `diagrams/wireframe-mobile.svg` (+ `.mmd`) |
 | Use-case or sequence diagram | `diagrams/use-case.puml` |
 | Component or class diagram | `diagrams/component-diagram.puml` |
 | Architecture explanation | Section 4 |
 | Page/component structure | Section 4.2 |
 | Navigation and language switching | Section 5 |
-| Storage approach | Section 6 |
-| At least two design decisions with trade-offs | Section 7 |
+| Storage approach | Section 7 |
+| At least two design decisions with trade-offs | Section 8 |
+| Implemented structure | Section 4.4 |
 
 ## 11. Review status and checkpoint
 
@@ -204,4 +221,4 @@ This is a proposed design baseline prepared for review. It must be checked again
 
 **Student review:** single-page information architecture approved; modern developer portfolio direction approved; two-column desktop hero and vertically stacked mobile hero approved; main hero heading will be “Tamana Alizada”; student-provided professional portrait approved for placement beside the name on desktop and below the introductory content on mobile  
 **Teacher Checkpoint #02:** pending  
-**Implementation status:** not yet assessed in this document
+**Implementation status:** implemented and tested locally on 2026-12-05 (`docs/04_testing.md`, 24/24 automated checks PASS)

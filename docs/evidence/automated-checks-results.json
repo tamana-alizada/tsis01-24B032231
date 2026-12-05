@@ -1,0 +1,242 @@
+[
+ {
+  "test_id": "T-01",
+  "ac_id": "AC-01",
+  "category": "content",
+  "steps": "Open home page (EN); inspect intro section",
+  "expected": "Name, major and short introduction visible",
+  "actual": "h1 'Tamana Alizada.', subtitle 'Computer Systems and Software', intro text 180 chars",
+  "result": "PASS",
+  "evidence": "docs/evidence/t01-intro-en.png"
+ },
+ {
+  "test_id": "T-02",
+  "ac_id": "AC-02",
+  "category": "content",
+  "steps": "Scroll to Education (EN)",
+  "expected": "KBTU, major and previous high school shown",
+  "actual": "KBTU, major and Mohammad Asif Mayel High School all present",
+  "result": "PASS",
+  "evidence": "docs/evidence/t02-education.png"
+ },
+ {
+  "test_id": "T-03",
+  "ac_id": "AC-03",
+  "category": "content",
+  "steps": "Scroll to Subjects (EN)",
+  "expected": "Completed and current subjects listed separately, no grades",
+  "actual": "Completed list 8 items, current list 3 items, no grades/GPA",
+  "result": "PASS",
+  "evidence": "docs/evidence/t03-subjects.png"
+ },
+ {
+  "test_id": "T-04",
+  "ac_id": "AC-04",
+  "category": "content",
+  "steps": "Scroll to Activities (EN)",
+  "expected": "Approved interests and team hackathon result shown",
+  "actual": "4 interests; KBTU SDG Hackathon 2026, third place described as team achievement",
+  "result": "PASS",
+  "evidence": "docs/evidence/t04-activities.png"
+ },
+ {
+  "test_id": "T-05",
+  "ac_id": "AC-05",
+  "category": "content",
+  "steps": "Scroll to Projects (EN); inspect cards and links",
+  "expected": "2 projects with purpose, contribution, technologies; only the public SweetSaver repo linked",
+  "actual": "2 cards, 7 technology tags, 1 link (public SweetSaver repo, new tab, rel noopener); no private repo link",
+  "result": "PASS",
+  "evidence": "docs/evidence/t05-projects.png"
+ },
+ {
+  "test_id": "T-06",
+  "ac_id": "AC-06",
+  "category": "content",
+  "steps": "Scroll to Future plans (EN)",
+  "expected": "Approved plans shown as goals",
+  "actual": "3 plan cards shown",
+  "result": "PASS",
+  "evidence": "docs/evidence/t06-plans.png"
+ },
+ {
+  "test_id": "T-07",
+  "ac_id": "AC-07",
+  "category": "language",
+  "steps": "Click data-testid=lang-kk",
+  "expected": "All text in Kazakh; html lang=kk",
+  "actual": "html lang=kk dir=ltr; nav: Кіріспе, Білім, Пәндер, Қызмет, Жобалар, Болашақ жоспарлар, Байланыс; title 'Тамана Ализада | Компьютерлік жүйелер және бағдарламалық қамтамасыз ету'",
+  "result": "PASS",
+  "evidence": "docs/evidence/t07-lang-kk.png"
+ },
+ {
+  "test_id": "T-08",
+  "ac_id": "AC-07",
+  "category": "language",
+  "steps": "Click data-testid=lang-ru",
+  "expected": "All text in Russian; html lang=ru",
+  "actual": "html lang=ru dir=ltr; nav: Вступление, Образование, Предметы, Деятельность, Проекты, Планы, Контакты; title 'Тамана Ализада | Компьютерные системы и программное обеспечение'",
+  "result": "PASS",
+  "evidence": "docs/evidence/t08-lang-ru.png"
+ },
+ {
+  "test_id": "T-09",
+  "ac_id": "AC-07",
+  "category": "language",
+  "steps": "Click data-testid=lang-en",
+  "expected": "All text in English; html lang=en",
+  "actual": "html lang=en dir=ltr; nav: Intro, Education, Subjects, Activities, Projects, Future plans, Contact; title 'Tamana Alizada | Computer Systems & Software'",
+  "result": "PASS",
+  "evidence": "docs/evidence/t09-lang-en.png"
+ },
+ {
+  "test_id": "T-10",
+  "ac_id": "AC-07",
+  "category": "language",
+  "steps": "Switch to KK and RU; list Latin-script words left in header, main and footer",
+  "expected": "Only names, project/technology names and official titles remain in Latin script",
+  "actual": "Latin words left - kk: none beyond names; ru: none beyond names",
+  "result": "PASS",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-11",
+  "ac_id": "AC-07",
+  "category": "language",
+  "steps": "Select RU, reload page; then select fa and back to EN",
+  "expected": "RU kept after reload; fa is RTL; EN restores LTR",
+  "actual": "after reload lang=ru (saved 'ru'); fa: fa-AF/rtl; back to en: en/ltr",
+  "result": "PASS",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-12",
+  "ac_id": "AC-08",
+  "category": "content",
+  "steps": "Scroll to Contact and Privacy; search page text for phone numbers, emails",
+  "expected": "LinkedIn and GitHub links and privacy statement; no phone, email or address",
+  "actual": "LinkedIn + GitHub links shown; privacy statement shown; no phone number or email pattern found in page text",
+  "result": "PASS",
+  "evidence": "docs/evidence/t12-contact-privacy.png"
+ },
+ {
+  "test_id": "T-13",
+  "ac_id": "AC-09",
+  "category": "navigation",
+  "steps": "Click each desktop nav link in turn, then Intro",
+  "expected": "Each section scrolls under the header (Contact, near the page end, comes into view) and its link is highlighted",
+  "actual": "education: top 100px, active=education; subjects: top 100px, active=subjects; activities: top 100px, active=activities; projects: top 100px, active=projects; plans: top 100px, active=plans; contact: top 491px, active=contact; intro: scrollY 0, active=intro",
+  "result": "PASS",
+  "evidence": "docs/evidence/t13-navigation.png"
+ },
+ {
+  "test_id": "T-14",
+  "ac_id": "AC-11",
+  "category": "accessibility",
+  "steps": "Click theme toggle, reload, toggle back; measure text contrast in both themes",
+  "expected": "Theme switches and persists; text contrast at least 4.5:1",
+  "actual": "dark on and saved, kept after reload; contrast dark body 19.3, muted 7.7, accent 9.6; light body 16.9, muted 6.3, accent 5.5",
+  "result": "PASS",
+  "evidence": "docs/evidence/t14-theme-dark.png"
+ },
+ {
+  "test_id": "T-15",
+  "ac_id": "",
+  "category": "accessibility",
+  "steps": "Check alt text, headings, landmarks, control names; press Tab then Enter on first element",
+  "expected": "All images have alt; one h1; landmarks present; every control named; skip link works",
+  "actual": "1 image(s) with alt 'Portrait of Tamana Alizada'; 1 h1; header/nav/main/footer present; 0 unnamed controls; first Tab = skip link, Enter moves focus to main",
+  "result": "PASS",
+  "evidence": "docs/evidence/t15-skip-link.png"
+ },
+ {
+  "test_id": "T-16",
+  "ac_id": "AC-10",
+  "category": "responsive",
+  "steps": "Open site at 375x812 (mobile) in EN, KK, RU, fa; measure page width with menu closed and open",
+  "expected": "Page width stays 375px (no horizontal scrolling)",
+  "actual": "en: 375px closed / 375px open; kk: 375px closed / 375px open; ru: 375px closed / 375px open; fa: 375px closed / 375px open",
+  "result": "PASS",
+  "evidence": "docs/evidence/t16-mobile-375-en.png"
+ },
+ {
+  "test_id": "T-17",
+  "ac_id": "AC-10",
+  "category": "navigation",
+  "steps": "At 375px tap data-testid=menu, then tap Projects",
+  "expected": "Menu opens with all section links; language buttons visible; tapping a link scrolls there and closes menu",
+  "actual": "desktop nav hidden, language buttons visible; menu open, aria-expanded=true, 8 links; after tap menu closed, Projects top 100px",
+  "result": "PASS",
+  "evidence": "docs/evidence/t16-mobile-375-kk-menu.png"
+ },
+ {
+  "test_id": "T-18",
+  "ac_id": "",
+  "category": "links",
+  "steps": "List every link and loaded file; check anchors exist, files load, no http:// links or assets",
+  "expected": "No broken anchors, no failed files, every external link uses HTTPS",
+  "actual": "13 internal anchors all resolve; 11 files loaded, 0 failed; external links: https://github.com/tamana-alizada/, https://github.com/tamana-alizada/web-dev-project, https://www.linkedin.com/in/tamana-alizada/",
+  "result": "PASS",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-19",
+  "ac_id": "",
+  "category": "forms",
+  "steps": "Search page for form fields",
+  "expected": "No forms: site collects no visitor data (contact via external profiles)",
+  "actual": "0 form fields found",
+  "result": "PASS",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-20",
+  "ac_id": "",
+  "category": "language",
+  "steps": "Check charset, viewport, page title in each language and Kazakh-specific letters",
+  "expected": "UTF-8, viewport set, meaningful translated title; Kazakh letters intact",
+  "actual": "charset UTF-8; viewport 'width=device-width, initial-scale=1'; titles kk 'Тамана Ализада | Компьютерлік жүйелер және бағдарламалық қамтамасыз ету', ru 'Тамана Ализада | Компьютерные системы и программное обеспечение', en 'Tamana Alizada | Computer Systems & Software'; Kazakh letters present: іғқңүұәө",
+  "result": "PASS",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-21",
+  "ac_id": "",
+  "category": "browser",
+  "steps": "Load in Chrome desktop (1280px) and Chrome mobile emulation (375px); read console",
+  "expected": "No console errors or page errors",
+  "actual": "Google Chrome 158 (headless): 0 console errors; mobile emulation runs above also had none",
+  "result": "PASS",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-22",
+  "ac_id": "",
+  "category": "error handling",
+  "steps": "Block localStorage (private-mode style) then switch RU and theme; separately store invalid language 'xx' and reload",
+  "expected": "Site still works without storage; invalid saved value falls back to English",
+  "actual": "without storage: lang=ru, dark=True, no crash; invalid 'xx' -> lang=en",
+  "result": "PASS",
+  "evidence": ""
+ },
+ {
+  "test_id": "T-23",
+  "ac_id": "",
+  "category": "error handling",
+  "steps": "Disable JavaScript and open the site",
+  "expected": "English content and all 8 sections still readable; note explains switching needs JavaScript",
+  "actual": "8 sections rendered without JavaScript; h1 'Tamana Alizada.'; noscript note present",
+  "result": "PASS",
+  "evidence": "docs/evidence/t23-no-javascript.png"
+ },
+ {
+  "test_id": "T-24",
+  "ac_id": "",
+  "category": "automated markers",
+  "steps": "Count data-testid and data-section markers required by the submission guide",
+  "expected": "lang-kk, lang-ru, lang-en, menu present; 8 data-section blocks",
+  "actual": "testids (kk,ru,en,fa,menu) counts [1, 1, 1, 1, 1]; sections intro, education, subjects, activities, projects, plans, contact, privacy",
+  "result": "PASS",
+  "evidence": ""
+ }
+]

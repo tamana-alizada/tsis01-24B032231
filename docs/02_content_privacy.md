@@ -2,7 +2,7 @@
 
 **Project:** Personal Portfolio Website  
 **Repository:** `tsis01-24B032231`  
-**Status:** T2 baseline prepared; remaining verification and translation tasks are listed in Section 8. Do not treat the website content or assets as release-approved until those checks are completed.
+**Status:** T2 baseline prepared; content implemented in the release (`src/assets/translations.js`, en/kk/ru/fa). The asset table (Section 3) was updated on 2026-12-05 to match the actual release. The student's own read-through of the Kazakh and Russian text is the last open item (Section 8).
 
 ## 1. Content purpose and editorial rules
 
@@ -32,8 +32,8 @@ The following inventory defines the content to be prepared for each language. It
 | CI-08 | Future plans | Approved future study and career interests, expressed as goals rather than guaranteed outcomes. | Translate approved plan statements. | Translate approved plan statements. | Student-provided plans. | Pending final wording |
 | CI-09 | Contact | LinkedIn: https://www.linkedin.com/in/tamana-alizada/ ; GitHub: https://github.com/tamana-alizada/ . | Translate labels and contact instructions. | Translate labels and contact instructions. | URLs supplied and approved by the student. | Professional links approved; no email address supplied |
 | CI-10 | Privacy | Short statement explaining that only selected professional information is published and that private details are excluded. | Translate and student-review privacy statement. | Translate and student-review privacy statement. | Original project policy based on the student's publication choices. | Draft; review before release |
-| CI-11 | Navigation / interface | Navigation labels, language controls, theme control, buttons, link labels and accessibility text. | Translate all interface strings. | Translate all interface strings. | Original interface copy written for this project. | To be implemented and reviewed |
-| CI-12 | Metadata | Page title, description and document language metadata. | Translate title/description; set `lang="kk"` when active. | Translate title/description; set `lang="ru"` when active. | Original metadata based on approved portfolio content. | To be implemented and reviewed |
+| CI-11 | Navigation / interface | Navigation labels, language controls, theme control, buttons, link labels and accessibility text. | Implemented in `translations.js` (kk). | Implemented in `translations.js` (ru). | Original interface copy written for this project. | Implemented; student read-through pending |
+| CI-12 | Metadata | Page title, description and document language metadata. | Implemented; `lang="kk"` set when active (test T-07). | Implemented; `lang="ru"` set when active (test T-08). | Original metadata based on approved portfolio content. | Implemented and tested; student read-through pending |
 
 ### Selected coursework for the portfolio
 
@@ -59,16 +59,17 @@ Do not describe the current courses as completed. The remaining current courses 
 
 ## 3. Asset inventory, ownership and licensing
 
-No third-party photographs, certificates, icons, logos, fonts or illustrations are approved for use by this baseline. The initial implementation should prefer CSS styling and original HTML/CSS elements. If an external asset is later added, its exact source, owner and license must be recorded in `LICENSES.md` before release.
+The baseline (v0.1–0.7) approved no third-party assets. The release uses the assets below; every one is recorded in `LICENSES.md`. No certificates, logos or other people's images are used.
 
 | Asset ID | Asset / intended use | Source and owner | License / permission | Decision |
 |---|---|---|---|---|
-| AS-01 | Student portrait | No portrait supplied/approved for this project. | Not applicable. | Omit unless the student later supplies and approves one. |
+| AS-01 | Student portrait (`src/assets/profile-photo.jpg`), hero section | Supplied by the student; owner Tamana Alizada. | Student's own photograph, published with her permission. | Used. Face not edited; circular crop; alt text in every language. |
 | AS-02 | KBTU logo | No official logo file selected. | Must verify official source and permitted use before inclusion. | Prefer institution name as text; do not copy an unverified logo. |
 | AS-03 | High-school logo | No logo file selected. | Must verify source and permission before inclusion. | Omit unless verified and approved. |
 | AS-04 | Project screenshots | Must come from the student's own project work and be checked for private data, credentials and third-party content. | Student-created screenshots; third-party elements within screenshots must be separately assessed. | Use only after inspection and approval. |
-| AS-05 | Icons | Prefer original CSS/simple text symbols. If a third-party icon set is used, record its exact package/source and license. | To be verified for the exact selected asset/package. | No unrecorded third-party icons. |
-| AS-06 | Fonts | Prefer system fonts initially. If a web font is added, record provider, font family and license. | To be verified for the exact font. | No unrecorded font files. |
+| AS-05 | Icons (arrows, menu, theme, GitHub, LinkedIn, project symbols) | Lucide icon set (https://lucide.dev), owner Lucide Contributors. | ISC License; notice kept in `src/assets/app.js`. | Used; recorded in `LICENSES.md`. |
+| AS-06 | Fonts DM Sans and IBM Plex Mono, self-hosted in `src/fonts/` | Google Fonts; owners The DM Sans Project Authors and IBM Corp. | SIL Open Font License 1.1 (licence files included). | Used; recorded in `LICENSES.md`. |
+| AS-09 | Favicon `src/favicon.ico` | Original "ta." monogram made for this project (replaced the Lovable logo from the starter template). | Student's own; DM Sans under OFL. | Used. |
 | AS-07 | Backgrounds / illustrations | Prefer original CSS backgrounds and shapes. | Original project code. | Allowed; record any external source if later introduced. |
 | AS-08 | External links / embedded media | Only student-approved professional profiles and project destinations. | Destination terms and ownership must be respected. | Add only after URL and content review. |
 
@@ -150,7 +151,7 @@ Before any public release, verify:
 
 1. Review the public SweetSaver repository (https://github.com/tamana-alizada/web-dev-project) to verify technologies and features; the student confirmed responsibility for the post-login first screen, profile and cart, and participation across frontend, backend, database and API integration. For the private University Management System, the student supplied a ZIP export; review screenshots and sample data for credentials or personal data before publication, and do not publish its private repository URL.
 2. Review any project screenshots for credentials, private data and third-party content before publication.
-3. Prepare and student-review the final Kazakh and Russian translations for all essential content.
+3. Kazakh and Russian translations are implemented for all essential content (tests T-07, T-08, T-10). **Student read-through still to do:** read every section in KK and RU on the live site and correct anything unnatural or misleading.
 4. Confirm the final future-plans wording and privacy statement against the implemented website behavior.
 5. Check the LinkedIn and GitHub profiles are suitable for public portfolio linking. No email address has been supplied, so none should be displayed unless the student later approves one.
 
@@ -167,5 +168,5 @@ The following facts have been confirmed by the student and should no longer be t
 | 0.5 | Draft update | Added selected completed technical subjects and separated current Fall 2026–2027 subjects; excluded transcript grades, GPA, student ID and document image from portfolio content. |
 | 0.6 | Draft update | Added the student-confirmed third-place team achievement at KBTU SDG Hackathon 2026 and corrected previously stale pending-confirmation notes. |
 | 0.7 | Draft update | Recorded the student's specific SweetSaver screens and cross-stack team contribution; added verified high-level features from the private University Management System ZIP; removed obsolete generic project descriptions. |
+| 0.8 | Release update (2026-12-05) | Asset inventory updated to the actual release: portrait, Lucide icons, self-hosted fonts and an original favicon replacing the Lovable logo; SweetSaver public repository link added to the site; CI-11 and CI-12 implemented. |
 
-Only actual student approvals, actual asset sources and completed reviews may be recorded as completed. Do not mark pending content, translations or permissions as verified until they have been checked.

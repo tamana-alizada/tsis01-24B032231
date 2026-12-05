@@ -158,3 +158,12 @@ A release is ready only when the essential sections, three languages, responsive
 ## 12. Change and checkpoint log
 
 This baseline is the initial proposed requirements set. Changes must be recorded with the date, reason, affected requirement IDs and evidence. Teacher supervision checkpoints must be recorded only after they actually occur.
+
+### Iteration log
+
+| Iteration | Dates | Outcome | Evidence |
+| --- | --- | --- | --- |
+| 1 — Baseline and design | completed 2026-12-05 (commits) | Requirements (FR-01–FR-10, NFR-01–NFR-10, US-01–US-11, AC-01–AC-11), content/privacy baseline (T2 v0.1–0.7) and design with UML/sitemap/wireframes completed. | Commits `c79a72d`, `5707c1e`, `cb35dc9`, `59143b2`, `158cca7` |
+| 2 — Build, verify, release | from 2026-12-05 | Prototype generated in Lovable (AI exchanges 01–06), converted to static files (07), reviewed (08); 24/24 automated checks PASS locally; requirements unchanged. **Still open:** manual test with another person, upload to InfinityFree and deployed-site checks, teacher checkpoints. | `docs/04_testing.md`, `docs/05_ai_review.md`, `docs/06_deployment.md` |
+
+Changes after teacher checkpoints: none recorded yet — no checkpoint had been held as of 2026-12-05 (`docs/08_checkpoints.md`).

@@ -1,2 +1,12 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/tamana-alizada/tsis01-24B032231
+Release tag: v1.0
+Vibe platform: Lovable
+Vibe platform project: https://tamana-portfolio.lovable.app
+Lovable-connected source repository (React/TanStack Start version): https://github.com/tamana-alizada/tamana-portfolio
+
+Contents of the repository:
+- Complete website source: src/ (static HTML, CSS, JavaScript, exactly as uploaded to InfinityFree htdocs)
+- README.md and AGENTS.md (scope, commands, conventions, acceptance criteria)
+- LICENSES.md (source, owner and licence of the photo, fonts, icons and reused components)
+- Diagram sources: docs/diagrams/*.puml (use case, components) and *.mmd (sitemap, desktop and mobile wireframes)
+- Documentation T1-T8: docs/, requirements.csv, tests.csv; AI evidence: ai/

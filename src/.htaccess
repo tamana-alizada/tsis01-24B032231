@@ -1,0 +1,25 @@
+DirectoryIndex index.html
+AddDefaultCharset UTF-8
+AddType text/javascript .js
+AddType font/ttf .ttf
+Options -Indexes
+
+# Basic security headers (ignored safely if mod_headers is unavailable)
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+
+# Force HTTPS: remove the "#" from the five lines below ONLY AFTER the free SSL
+# certificate is active for your InfinityFree subdomain (see docs/06_deployment.md).
+# RewriteEngine On
+# RewriteCond %{HTTP:X-Forwarded-Proto} !https
+# RewriteCond %{HTTPS} off
+# RewriteCond %{HTTP:CF-Visitor} !{"scheme":"https"}
+# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType font/ttf "access plus 1 year"
+</IfModule>

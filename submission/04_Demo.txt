@@ -1,4 +1,9 @@
-URL: https://
+URL: https://tamana-alizada.site.je/
 Commit: v1.0
-Test credentials: see submission form / not required
+Test credentials: not required (the site has no login)
 Known limitations:
+- Single static page: language and theme switching need JavaScript; without JavaScript the English version is shown.
+- Language and theme choices are stored only in the visitor's browser (localStorage).
+- Persian/Dari is an extra language; its text uses the device's system font.
+- No contact form: contact is through LinkedIn and GitHub only.
+- Free InfinityFree hosting: no uptime guarantee, daily usage limits, new subdomains/SSL can take time to activate.
