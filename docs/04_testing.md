@@ -24,7 +24,7 @@ Every test with its acceptance criterion, steps, expected and actual result is i
 | NFR-05 Security | — | — | T-18, T-19, T-22, security review below | PASS locally |
 | NFR-06 Performance | — | — | T-18 (11 files, ≈ 650 KB total) | PASS |
 | NFR-08 Compatibility | — | — | T-21 | Chrome |
-| NFR-09 Reliability | — | — | T-22, T-23 | PASS locally; deployed site also cheked |
+| NFR-09 Reliability | — | — | T-22, T-23 | PASS locally; deployed site also checked |
 | NFR-10 Internationalization | — | — | T-07–T-11, T-20 | PASS |
 | Submission-guide markers | — | — | T-24 | PASS |
 
