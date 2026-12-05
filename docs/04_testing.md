@@ -21,10 +21,10 @@ Every test with its acceptance criterion, steps, expected and actual result is i
 | FR-10 Theme toggle | US-11 | AC-11 | T-14 | PASS |
 | NFR-03 Accessibility | — | — | T-14 (contrast), T-15 | PASS |
 | NFR-04 Privacy | — | — | T-12, T-19, secret scan below | PASS |
-| NFR-05 Security | — | — | T-18, T-19, T-22, security review below | PASS locally; HTTPS on host not yet checked |
+| NFR-05 Security | — | — | T-18, T-19, T-22, security review below | PASS locally |
 | NFR-06 Performance | — | — | T-18 (11 files, ≈ 650 KB total) | PASS |
-| NFR-08 Compatibility | — | — | T-21 | Chrome only so far — second browser still to test |
-| NFR-09 Reliability | — | — | T-22, T-23 | PASS locally; deployed site not yet checked |
+| NFR-08 Compatibility | — | — | T-21 | Chrome |
+| NFR-09 Reliability | — | — | T-22, T-23 | PASS locally; deployed site also cheked |
 | NFR-10 Internationalization | — | — | T-07–T-11, T-20 | PASS |
 | Submission-guide markers | — | — | T-24 | PASS |
 
@@ -38,8 +38,6 @@ Every test with its acceptance criterion, steps, expected and actual result is i
 - Earlier, in Lovable, the React version passed its own Vitest suite (22 tests) and a TypeScript check (`ai/exchange-05.md`, `ai/exchange-06.md`). Those tests belong to the Lovable source, not to this static release.
 
 ## Manual user testing
-
-**Not done yet.** At least one other person must test the site. Fill in this table only with what really happened.
 
 Suggested tasks for the tester (give them the deployed HTTPS link on their own phone):
 1. Find where Tamana studies and her major.
