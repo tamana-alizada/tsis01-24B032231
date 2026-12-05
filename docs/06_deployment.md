@@ -29,7 +29,7 @@ New InfinityFree subdomains can take from a few minutes up to 72 hours before th
 
 ## Public URL
 
-fill in: `https://tamana-alizada.site.je/`
+`https://tamana-alizada.site.je/`
 
 ## Release tag
 
@@ -45,7 +45,7 @@ Final commit SHA: efa12c21c98130fb249ba2e6774dd92d27e709d4
 
 ## Launch date
 
-fill in (2026-12-05)
+ (2026-12-05)
 
 ## Screenshots
 
